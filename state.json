@@ -1,7 +1,24 @@
 {
  "cursor": 4,
- "next_id": 1,
+ "next_id": 2,
  "offset": 80951081,
- "posts": {},
- "seen": {}
+ "posts": {
+  "1": {
+   "area": "outro",
+   "id_n": 1,
+   "lang": "en",
+   "name": null,
+   "raw_id": "4043854668798961794_25809773489",
+   "src": "sc",
+   "status": "novo",
+   "summary": "Procura designer para projetos de interior design, planejamento de espaço e renovação.",
+   "text": "📢 WE ARE HIRING – DESIGNER!\nWe are looking for a creative, passionate and detail-oriented Designer to join our team!(DESIGN N BUILD N RENOVATION)\n\nIf you have a passion for interior design, space planning and transforming ideas into beautiful spaces, we would love to hear from you!\n\nJob Responsibilities:\n\n* Develop creative interior design concepts and layouts.\n* Prepare 2D drawings, 3D designs and visual presentations.\n* Work on Design & Build and Renovation projects.",
+   "ts": "2026-12-03T08:04:23+00:00",
+   "url": "https://www.threads.com/@syaff.rsy/post/DgeqGVhESiC",
+   "user": "syaff.rsy"
+  }
+ },
+ "seen": {
+  "4043854668798961794_25809773489": "2026-12-04"
+ }
 }
