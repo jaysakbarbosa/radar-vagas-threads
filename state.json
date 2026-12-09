@@ -1,6 +1,6 @@
 {
  "cursor": 4,
- "next_id": 2,
+ "next_id": 3,
  "offset": 80951081,
  "posts": {
   "1": {
@@ -16,10 +16,25 @@
    "ts": "2026-12-03T08:04:23+00:00",
    "url": "https://www.threads.com/@syaff.rsy/post/DgeqGVhESiC",
    "user": "syaff.rsy"
+  },
+  "2": {
+   "area": "grafico",
+   "id_n": 2,
+   "lang": "en",
+   "name": "Karlinda",
+   "raw_id": "4048289443204035028_42815976394",
+   "src": "sc",
+   "status": "novo",
+   "summary": "Procura Junior Graphic Designer para equipe de Marketing",
+   "text": "🎨 *We're hiring! Junior Graphic Designer*\n \nIntertek Indonesia is looking for a Junior Graphic Designer to join our Marketing team!\n \nIf you enjoy creating engaging visual content, designing marketing materials, and exploring your creativity through graphic and video design, this could be the opportunity for you!\n \nWhat we're looking for:\n- D3/S1 in Graphic Design, Visual Communication Design (DKV), Multimedia, or related fields.\n- Fresh graduates are welcome!",
+   "ts": "2026-12-09T10:55:30+00:00",
+   "url": "https://www.threads.com/@karlindaaptr/post/DguaczCI_HU",
+   "user": "karlindaaptr"
   }
  },
  "seen": {
   "4043854668798961794_25809773489": "2026-12-04",
-  "4046794418766864960_45628247264": "2026-12-07"
+  "4046794418766864960_45628247264": "2026-12-07",
+  "4048289443204035028_42815976394": "2026-12-09"
  }
 }
