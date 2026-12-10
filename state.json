@@ -1,6 +1,6 @@
 {
  "cursor": 4,
- "next_id": 3,
+ "next_id": 4,
  "offset": 80951081,
  "posts": {
   "1": {
@@ -30,11 +30,26 @@
    "ts": "2026-12-09T10:55:30+00:00",
    "url": "https://www.threads.com/@karlindaaptr/post/DguaczCI_HU",
    "user": "karlindaaptr"
+  },
+  "3": {
+   "area": "moveis",
+   "id_n": 3,
+   "lang": "en",
+   "name": null,
+   "raw_id": "4049109808281023819_63385909594",
+   "src": "sc",
+   "status": "novo",
+   "summary": "Contrata dois designers de interior, junior e com experiência",
+   "text": "We’re hiring two designers.\n\nWe’re a small team that’s expanding. That means room to shape your role, not just fill one.\n\nIf you’ve ever watched your best detail get cut to make a quote cheaper, or finished a home nobody knew you designed, you’ll probably like it here. Every good project gets a proper shoot, and if you’re just starting out, we’ll teach you properly.\n\nInterior Designer, 2 to 4 years. Junior Designer, fresh grads and career switchers welcome.\n\nApply via the link in bio.",
+   "ts": "2026-12-10T14:05:25+00:00",
+   "url": "https://www.threads.com/@fourbyeightdesign/post/DgxU-rjI_VL",
+   "user": "fourbyeightdesign"
   }
  },
  "seen": {
   "4043854668798961794_25809773489": "2026-12-04",
   "4046794418766864960_45628247264": "2026-12-07",
-  "4048289443204035028_42815976394": "2026-12-09"
+  "4048289443204035028_42815976394": "2026-12-09",
+  "4049109808281023819_63385909594": "2026-12-10"
  }
 }
